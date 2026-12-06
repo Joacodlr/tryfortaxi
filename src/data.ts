@@ -65,7 +65,7 @@ export const SERVICES: Service[] = [
     short: "Rutas diarias para tu empresa: puntuales, seguras y a la medida de tus turnos.",
     long: "Llevamos a tus colaboradores de su casa al trabajo y de regreso, todos los días. Diseñamos contigo las rutas y horarios según tus turnos, para que tu equipo llegue a tiempo y descansado.",
     points: ["Rutas y horarios a la medida", "Turnos de día, noche y madrugada", "Conductores fijos y con experiencia", "Facturación mensual para empresas"],
-    image: img("sentra-plata.jpg"),
+    image: img("personal-bayovar.jpg"),
   },
   {
     id: "turismo",
@@ -107,13 +107,14 @@ export type Vehicle = {
   features: string[];
 };
 
-// PENDIENTE: confirmar la flota real y conseguir foto de la van del logo.
+// PENDIENTE: confirmar la flota real.
 export const FLEET: Vehicle[] = [
   {
     name: "Van ejecutiva",
     type: "Van",
     seats: 10,
     luggage: "Equipaje grande",
+    image: img("van-ejecutiva.jpg"),
     features: ["Aire acondicionado", "Ideal para grupos y personal", "Asientos reclinables"],
   },
   {
@@ -166,7 +167,13 @@ export const FLEET: Vehicle[] = [
   },
 ];
 
-export const HERO_SLIDES = [img("sentra-plata.jpg"), img("xtrail-rojo.jpg"), img("santafe-plata.jpg"), img("elantra-azul.jpg")];
+export const HERO_SLIDES = [
+  img("van-ejecutiva.jpg"),
+  img("equipo-van.jpg"),
+  img("sentra-plata.jpg"),
+  img("xtrail-rojo.jpg"),
+  img("santafe-plata.jpg"),
+];
 
 export const REASONS = [
   { icon: "clock", title: "Puntualidad", text: "Salimos y llegamos a la hora acordada. Tu equipo y tus pasajeros no esperan." },

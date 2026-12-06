@@ -191,7 +191,7 @@ function AboutTeaser() {
     <section className="bg-mist py-20 sm:py-28">
       <div className="shell grid items-center gap-12 lg:grid-cols-2">
         <Reveal className="relative">
-          <img src={img("elantra-azul.jpg")} alt="Una de nuestras unidades" loading="lazy" className="aspect-[4/3] w-full rounded-3xl object-cover shadow-lift" />
+          <img src={img("personal-bayovar.jpg")} alt="Nuestro equipo trasladando personal al Terminal Bayóvar" loading="lazy" className="aspect-[4/3] w-full rounded-3xl object-cover shadow-lift" />
           <div className="absolute -right-2 -bottom-8 hidden w-56 rounded-2xl bg-navy p-5 text-white shadow-lift sm:block lg:-right-8">
             <img src={img("logo-mark.png")} alt="" className="mb-3 h-14 w-auto rounded-lg bg-white p-1" />
             <p className="font-display text-lg leading-snug font-extrabold">Servicio turístico y de personal</p>
@@ -330,7 +330,7 @@ function CtaBand() {
 export function AboutPage() {
   return (
     <>
-      <PageHero title="Nosotros" crumb="Nosotros" image={img("santafe-plata.jpg")}>
+      <PageHero title="Nosotros" crumb="Nosotros" image={img("personal-campo.jpg")}>
         Conoce a la empresa detrás de cada viaje.
       </PageHero>
 
@@ -352,7 +352,7 @@ export function AboutPage() {
             </div>
           </Reveal>
           <Reveal delay={100}>
-            <img src={img("sentra-plata.jpg")} alt="Una de nuestras unidades" className="aspect-[4/3] w-full rounded-3xl object-cover shadow-lift" />
+            <img src={img("equipo-van.jpg")} alt="Personal transportado en nuestra van ejecutiva" className="aspect-[4/3] w-full rounded-3xl object-cover shadow-lift" />
           </Reveal>
         </div>
       </section>
@@ -387,7 +387,7 @@ export function AboutPage() {
 export function ServicesPage() {
   return (
     <>
-      <PageHero title="Nuestros servicios" crumb="Servicios" image={img("xtrail-rojo.jpg")}>
+      <PageHero title="Nuestros servicios" crumb="Servicios" image={img("personal-equipaje.jpg")}>
         Transporte de personal, turismo, traslados y viajes privados.
       </PageHero>
 
@@ -445,7 +445,7 @@ export function FleetPage() {
   const list = FLEET.filter((v) => type === "Todas" || v.type === type);
   return (
     <>
-      <PageHero title="Nuestra flota" crumb="Flota" image={img("sportage-blanco.jpg")}>
+      <PageHero title="Nuestra flota" crumb="Flota" image={img("van-ejecutiva.jpg")}>
         Unidades limpias, revisadas y con aire acondicionado.
       </PageHero>
       <section className="py-16 sm:py-20">
